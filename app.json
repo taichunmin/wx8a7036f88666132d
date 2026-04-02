@@ -1,0 +1,76 @@
+{
+  "entryPagePath": "pages/connect/connect",
+  "pages": [
+    "pages/connect/connect",
+    "pages/home/home",
+    "pages/slots/slots",
+    "pages/slot-edit/slot-edit",
+    "pages/cards/cards",
+    "pages/card-detail/card-detail",
+    "pages/card-select/card-select",
+    "pages/reader/reader",
+    "pages/card-write/card-write",
+    "pages/sector-details/sector-details",
+    "pages/settings/settings",
+    "pages/firmware/firmware",
+    "pages/geofence/geofence",
+    "pages/geofence-edit/geofence-edit"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "电子围栏功能需要获取您的位置信息用于自动切换卡槽"
+    }
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#007AFF",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "text": "连接",
+        "pagePath": "pages/connect/connect",
+        "iconPath": "static/icons/connect.png",
+        "selectedIconPath": "static/icons/connect-active.png"
+      },
+      {
+        "text": "设备",
+        "pagePath": "pages/home/home",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "text": "卡槽",
+        "pagePath": "pages/slots/slots",
+        "iconPath": "static/icons/slots.png",
+        "selectedIconPath": "static/icons/slots-active.png"
+      },
+      {
+        "text": "卡包",
+        "pagePath": "pages/cards/cards",
+        "iconPath": "static/icons/cards.png",
+        "selectedIconPath": "static/icons/cards-active.png"
+      },
+      {
+        "text": "读卡",
+        "pagePath": "pages/reader/reader",
+        "iconPath": "static/icons/reader.png",
+        "selectedIconPath": "static/icons/reader-active.png"
+      }
+    ]
+  },
+  "renderer": "webview",
+  "requiredPrivateInfos": [
+    "getLocation"
+  ],
+  "componentFramework": "exparser",
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "ChameleonUltra",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f8f8f8",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "plugins": {}
+}
